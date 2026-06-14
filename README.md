@@ -74,3 +74,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 # Covid-Haritas-Project
 # Covid-Harita-Proje
 # Covid-Haritas-Project
+# Covid-Harita-Proje
